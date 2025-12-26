@@ -1,0 +1,38 @@
+#avt img {
+    width: 150px;
+    height: 150px;
+    border-radius: 65px;
+    transform: translate(130px, 10px);
+}
+
+#avt {
+    width:400px;
+    margin: 150px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+    padding:25px 17px;
+}
+
+#avt h1 {
+    transform: translate(115px, -5px);
+}
+
+#avt p {
+    transform: translate(115px, -10px);
+}
+
+#avt button {
+    transform: translate(177px, -5px);
+    padding: 8px 15px;
+    border:none;
+    background-color:blue;
+    color:white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+#avt button:hover {
+    background-color: fuchsia;
+}
+

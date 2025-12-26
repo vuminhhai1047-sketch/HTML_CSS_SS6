@@ -1,0 +1,51 @@
+#phone {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin:150px;
+    width:900px;
+    background-color: antiquewhite;
+}
+
+.phone1 {
+    width:400px;
+    height:300px;
+    margin:30px;
+    background-color: aquamarine;
+    padding: 10px 47px;
+    border-radius: 10px;
+}
+
+.phone1 img {
+    transform:scale(1);
+    padding-left: 17px;
+    padding-top: 10px;
+}
+
+.phone1 button {
+    border:none;
+    margin-top: 20px;
+    margin-left: 30px;
+    padding:4px 15px;
+    background-color: gold;
+    color:white;
+}
+
+.phone1 p {
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.phone1 h2 {
+    margin-top: 30px;
+    margin-left: 15px;
+}
+
+.phone1 button::after {
+    content: "->"
+}
+
+.phone1 button:hover {
+    background-color: deeppink;
+    transition: 2s ;
+}

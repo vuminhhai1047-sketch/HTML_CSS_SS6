@@ -1,0 +1,46 @@
+#page {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin:50px 0px;
+    width: 900px;
+    background: #f2f7f8;
+}
+
+.pic img {
+    width:150px;
+    height:150px;
+    border-radius: 70px;
+    padding-left: 5px;
+}
+
+.pic {
+    margin: 45px;
+    background: #cfeaf8;
+    width: 990px;
+    height: 290px;
+    padding-left: 100px;
+    padding-top: 40px;
+    border-radius: 20px;
+}
+
+.pic p {
+    padding-right: 90px;
+    text-align: center;
+    color: #333;
+}
+
+.pic h2 {
+    padding-left: 15px;
+    color: #000;
+}
+
+#page span:nth-of-type(2) {
+    padding-bottom: 25px;
+    height: 270px;
+
+}
+
+.pic:hover {
+    background-color: #84cff4;
+}

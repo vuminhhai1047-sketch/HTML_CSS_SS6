@@ -1,0 +1,31 @@
+body button {
+    margin:50px;
+}
+
+#primary {
+    list-style: none;
+    border:none;
+    background-color: cornflowerblue;
+    color:white;
+    border-radius:5px;
+    transform:scale(2);
+    padding:8px 14px;
+}
+
+#secondary {
+    border:none;
+    background-color: rgb(241, 224, 202);
+    color:white;
+    border-radius:5px;
+    transform:scale(2);
+    padding:8px 8px;
+}
+
+#danger {
+    border:none;
+    background-color: red;
+    color:white;
+    border-radius:5px;
+    transform:scale(2);
+    padding:8px 16px;
+}

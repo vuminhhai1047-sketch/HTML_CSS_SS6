@@ -1,0 +1,29 @@
+.product {
+    list-style: none;
+    background-color: aqua;
+    border: 10px solid aqua;
+    border-radius: 10px;
+}
+
+#productB {
+    background-color: aquamarine;
+    padding:10px 10px;
+    margin:20px;
+    border-radius: 10px;
+}
+
+.productA {
+    background-color: aquamarine;
+    padding:10px 10px;
+    margin:20px;
+    border-radius: 10px;
+}
+
+.productA:hover {
+    background-color: goldenrod;
+}
+
+#productB:hover {
+    background-color: goldenrod;
+}
+

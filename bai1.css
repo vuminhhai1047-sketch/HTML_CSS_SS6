@@ -1,0 +1,21 @@
+* {
+    margin: 15px;
+    padding:10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:large;
+}
+
+#title {
+    color:rgb(59, 59, 158);
+    font-size:xx-large;
+}
+
+#titlep {
+    color:rgb(40, 166, 124);
+    font-size:x-large;
+}
+
+.hai1 {
+    background-color: rgba(229, 255, 0, 0.5);
+}
+
